@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets & local config
+.env
+.env.local
+
+# Pipeline output
+output.json
+
+# Editors
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
